@@ -820,7 +820,7 @@
                 "language": "Python",
                 "license": null,
                 "last_commit": "2024-01-24T10:27:12Z",
-                "open_issues": 3,
+                "open_issues": 0,
                 "owner": "koushiksrivats",
                 "repo": "face_attribute_attack",
                 "stars": 46,
@@ -2492,7 +2492,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:18:51.535Z",
+    "last_updated": "2026-11-29T07:51:10.875Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of tools, papers and code related to Deepfake Detection.",
@@ -2504,7 +2504,7 @@
       "open_issues": 18,
       "owner": "Daisy-Zhang",
       "repo": "Awesome-Deepfakes-Detection",
-      "stars": 1859,
+      "stars": 1858,
       "topics": [
         "awesome",
         "code",
